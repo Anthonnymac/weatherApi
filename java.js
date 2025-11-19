@@ -1,19 +1,4 @@
-let form = document.getElementByClassName("weather");
-
-form.addEventListener("submit", function (event) {
-  event.preventDefault();
-
-  let lon = document.getElementByClassName("longi").value;
-
-  let lat = document.getElementByClassName("lati").value;
-
-  let key = document.getElementByClassName("keys").value;
-
-
-  getWeather(lon, lat, key);
-});
-
-// let apikey = "390b9e58ac2622a7ebfdc89d11c7a46f";
+let form = document.getElementById("weatherInfo");
 
 async function getWeather(lon, lat, key) {
   let weatherEndpoint = `https://api.openweathermap.org/data/2.5/weather?lat=${lat}&lon=${lon}&appid=${key}`;
@@ -32,4 +17,24 @@ async function getWeather(lon, lat, key) {
     console.log(error);
   }
 }
-getWeather(lon, lat, key)
+
+form.addEventListener("submit", function (event) {
+  event.preventDefault();
+
+  let lon = document.getElementById("longi").value;
+
+  let lat = document.getElementById("lati").value;
+
+  let key = document.getElementById("keys").value;
+
+
+  getWeather(lon, lat, key);
+});
+
+
+
+
+// let apikey = "390b9e58ac2622a7ebfdc89d11c7a46f";
+
+
+// getWeather(lon, lat, key)
