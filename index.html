@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+    <style>
+        .weather{
+            width: 300px;
+            margin: 10% auto;
+
+        }
+        .weather input[name="longitude"], .weather input[name="latitude"]{
+            width: 100%;
+            outline: none;
+            height:  30px;
+            font-size: 20px;
+            border-radius: 5px;
+            border: 1px solid black;
+        }
+        .weather input[type="submit"]{
+            width: 50%;
+            height: 30px;
+            border-radius: 5px;
+            border: 1px solid black;
+            color: white;
+            background-color: chocolate;
+        }
+    </style>
+</head>
+<body>
+    <form class="weather">
+        <label for="longitude">Longitude:</label>
+        <input type="number" class="longi" name="longitude"> <br> <br>
+        <label for="latitude">Latitude:</label>
+        <input type="number" class="lati" name="latitude"> <br> <br>
+        <label for="latitude">Keys:</label>
+        <input type="number" class="keys" name="latitude"> <br> <br>
+        <input type="submit">
+    </form>
+
+
+    <script src="java.js"></script>
+</body>
+</html>
